@@ -1,0 +1,10 @@
+{
+  "name": "bonfire",
+  "version": "0.1.0",
+  "description": "Rest, respawn, ship: session handoffs, shipping, tickets, deploys, UI playtests and design builds",
+  "author": {
+    "name": "Med Rami"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/medramii/bonfire"
+}

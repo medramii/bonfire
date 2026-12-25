@@ -1,0 +1,6 @@
+{
+  "name": "bonfire",
+  "description": "The bonfire plugin",
+  "owner": { "name": "Med Rami" },
+  "plugins": [{ "name": "bonfire", "source": "./", "description": "Session handoffs, shipping, tickets, deploys, UI playtests and design builds" }]
+}
