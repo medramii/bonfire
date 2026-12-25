@@ -21,4 +21,8 @@ Settings live in `.bonfire/config.md`, created by asking you once. See [shared/r
 
 `quest` and `forge` need a `grilling` skill, such as the one in [mattpocock/skills](https://github.com/mattpocock/skills). Trackers need their MCP server (Jira, Trello) or `gh` (GitHub).
 
+## Safety
+
+The limits in these skills, such as asking before a deploy or before running a command from a repo's config, are instructions to Claude. No code enforces them, so keep your permission settings as your real guard.
+
 MIT licensed.
